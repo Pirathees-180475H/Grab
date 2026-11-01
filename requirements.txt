@@ -1,0 +1,5 @@
+PySide6>=6.6
+yt-dlp>=2024.12.0
+# Browser impersonation; some sites refuse requests without it.
+curl_cffi>=0.10
+pyinstaller>=6.3
